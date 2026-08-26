@@ -1,17 +1,5 @@
-## 使用技術
+# AI Agent CLI
 
-- Python
-- OpenAI API
-- JSON
+OpenAI APIを利用して、ローカルにあるGitプロジェクトのソースコード修正を自動化するCLI型AI エージェント。
 
-## コマンド
-
-/exit
-/history
-/clear
-/help
-
-## 起動方法
-
-1. OPENAI_API_KEYを設定
-2. python main.py
+ユーザーが修正対象のプロジェクトを指定し、AIに修正内容を伝えることで、AIが必要なファイルを読み取り、修正・差分確認・Git操作・GitLabのマージリクエスト作成までを行う。
